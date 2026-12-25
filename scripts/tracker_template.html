@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SheetyTorch: ONNX opset {{OPSET}} tracker</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --muted: #666666;
+  --line: #e7e7e7; --fill: #257de0; --track: #cce3fd; --done: #006c10;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --muted: #9c9c9c;
+    --line: #303030; --fill: #338ced; --track: #0e3d7e; --done: #53c556;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 70rem; padding: 2.5rem 1rem 4rem;
+  background: var(--page); color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+h1 { margin: 0; font-size: 1.25rem; }
+h2 { margin: 0 0 .75rem; font-size: 1rem; }
+p { margin: 0; color: var(--muted); }
+.hero { margin: 1.5rem 0 .75rem; font-size: 1rem; color: var(--muted); }
+.hero strong { font-size: 4rem; line-height: 1; font-weight: 600; color: var(--ink); }
+.meter { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+.meter div { height: 100%; width: {{PERCENT}}%; background: var(--fill); }
+.legend { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin: .75rem 0 2rem; }
+section {
+  margin-top: 1rem; padding: 1rem; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px;
+}
+.count { margin-left: .25rem; font-weight: 400; color: var(--muted); }
+ul {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+  gap: 0 1rem; margin: 0; padding: 0; list-style: none;
+}
+li a { display: block; padding: .2rem 0; color: var(--muted); text-decoration: none; overflow-wrap: anywhere; }
+li a:hover, li a:focus-visible { text-decoration: underline; }
+li:not([data-status="not implemented"]) a { color: var(--ink); }
+li[data-status="implemented"] .icon { color: var(--done); font-weight: 700; }
+.icon { display: inline-block; width: 1.4em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+</head>
+<body>
+<h1>SheetyTorch</h1>
+<p>ONNX operators that compile to Excel formulas. Opset {{OPSET}}, as defined by ONNX {{RELEASE}}.</p>
+<p class="hero"><strong>{{DONE}}</strong> of {{TOTAL}} operators implemented ({{PERCENT}}%)</p>
+<div class="meter" role="img" aria-label="{{DONE}} of {{TOTAL}} operators implemented"><div></div></div>
+<p class="legend">
+  <span>✓ {{DONE}} implemented</span>
+  <span>◐ {{STARTED}} in progress</span>
+  <span>○ {{TODO}} not implemented</span>
+</p>
+{{CATEGORIES}}
+</body>
+</html>

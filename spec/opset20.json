@@ -1,0 +1,965 @@
+{
+  "opset": 20,
+  "onnx_release": "1.15.0",
+  "deprecated": [
+    "Scatter",
+    "Upsample"
+  ],
+  "operators": [
+    {
+      "name": "Abs",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Acos",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Acosh",
+      "since_version": 9,
+      "category": "math"
+    },
+    {
+      "name": "Add",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "AffineGrid",
+      "since_version": 20,
+      "category": "tensor"
+    },
+    {
+      "name": "And",
+      "since_version": 7,
+      "category": "logical"
+    },
+    {
+      "name": "ArgMax",
+      "since_version": 13,
+      "category": "reduction"
+    },
+    {
+      "name": "ArgMin",
+      "since_version": 13,
+      "category": "reduction"
+    },
+    {
+      "name": "Asin",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Asinh",
+      "since_version": 9,
+      "category": "math"
+    },
+    {
+      "name": "Atan",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Atanh",
+      "since_version": 9,
+      "category": "math"
+    },
+    {
+      "name": "AveragePool",
+      "since_version": 19,
+      "category": "nn"
+    },
+    {
+      "name": "BatchNormalization",
+      "since_version": 15,
+      "category": "nn"
+    },
+    {
+      "name": "Bernoulli",
+      "since_version": 15,
+      "category": "generator"
+    },
+    {
+      "name": "BitShift",
+      "since_version": 11,
+      "category": "logical"
+    },
+    {
+      "name": "BitwiseAnd",
+      "since_version": 18,
+      "category": "logical"
+    },
+    {
+      "name": "BitwiseNot",
+      "since_version": 18,
+      "category": "logical"
+    },
+    {
+      "name": "BitwiseOr",
+      "since_version": 18,
+      "category": "logical"
+    },
+    {
+      "name": "BitwiseXor",
+      "since_version": 18,
+      "category": "logical"
+    },
+    {
+      "name": "BlackmanWindow",
+      "since_version": 17,
+      "category": "math"
+    },
+    {
+      "name": "Cast",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "CastLike",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "Ceil",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Celu",
+      "since_version": 12,
+      "category": "math"
+    },
+    {
+      "name": "CenterCropPad",
+      "since_version": 18,
+      "category": "tensor"
+    },
+    {
+      "name": "Clip",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Col2Im",
+      "since_version": 18,
+      "category": "nn"
+    },
+    {
+      "name": "Compress",
+      "since_version": 11,
+      "category": "tensor"
+    },
+    {
+      "name": "Concat",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "ConcatFromSequence",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "Constant",
+      "since_version": 19,
+      "category": "generator"
+    },
+    {
+      "name": "ConstantOfShape",
+      "since_version": 20,
+      "category": "generator"
+    },
+    {
+      "name": "Conv",
+      "since_version": 11,
+      "category": "nn"
+    },
+    {
+      "name": "ConvInteger",
+      "since_version": 10,
+      "category": "nn"
+    },
+    {
+      "name": "ConvTranspose",
+      "since_version": 11,
+      "category": "nn"
+    },
+    {
+      "name": "Cos",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Cosh",
+      "since_version": 9,
+      "category": "math"
+    },
+    {
+      "name": "CumSum",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "DFT",
+      "since_version": 20,
+      "category": "math"
+    },
+    {
+      "name": "DeformConv",
+      "since_version": 19,
+      "category": "nn"
+    },
+    {
+      "name": "DepthToSpace",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "DequantizeLinear",
+      "since_version": 19,
+      "category": "quantization"
+    },
+    {
+      "name": "Det",
+      "since_version": 11,
+      "category": "math"
+    },
+    {
+      "name": "Div",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "Dropout",
+      "since_version": 13,
+      "category": "nn"
+    },
+    {
+      "name": "DynamicQuantizeLinear",
+      "since_version": 11,
+      "category": "quantization"
+    },
+    {
+      "name": "Einsum",
+      "since_version": 12,
+      "category": "math"
+    },
+    {
+      "name": "Elu",
+      "since_version": 6,
+      "category": "math"
+    },
+    {
+      "name": "Equal",
+      "since_version": 19,
+      "category": "logical"
+    },
+    {
+      "name": "Erf",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Exp",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Expand",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "EyeLike",
+      "since_version": 9,
+      "category": "generator"
+    },
+    {
+      "name": "Flatten",
+      "since_version": 13,
+      "category": "nn"
+    },
+    {
+      "name": "Floor",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "GRU",
+      "since_version": 14,
+      "category": "rnn"
+    },
+    {
+      "name": "Gather",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "GatherElements",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "GatherND",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Gelu",
+      "since_version": 20,
+      "category": "math"
+    },
+    {
+      "name": "Gemm",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "GlobalAveragePool",
+      "since_version": 1,
+      "category": "nn"
+    },
+    {
+      "name": "GlobalLpPool",
+      "since_version": 2,
+      "category": "nn"
+    },
+    {
+      "name": "GlobalMaxPool",
+      "since_version": 1,
+      "category": "nn"
+    },
+    {
+      "name": "Greater",
+      "since_version": 13,
+      "category": "logical"
+    },
+    {
+      "name": "GreaterOrEqual",
+      "since_version": 16,
+      "category": "logical"
+    },
+    {
+      "name": "GridSample",
+      "since_version": 20,
+      "category": "tensor"
+    },
+    {
+      "name": "GroupNormalization",
+      "since_version": 18,
+      "category": "nn"
+    },
+    {
+      "name": "HammingWindow",
+      "since_version": 17,
+      "category": "math"
+    },
+    {
+      "name": "HannWindow",
+      "since_version": 17,
+      "category": "math"
+    },
+    {
+      "name": "HardSigmoid",
+      "since_version": 6,
+      "category": "math"
+    },
+    {
+      "name": "HardSwish",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "Hardmax",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Identity",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "If",
+      "since_version": 19,
+      "category": "controlflow"
+    },
+    {
+      "name": "ImageDecoder",
+      "since_version": 20,
+      "category": "image"
+    },
+    {
+      "name": "InstanceNormalization",
+      "since_version": 6,
+      "category": "nn"
+    },
+    {
+      "name": "IsInf",
+      "since_version": 20,
+      "category": "tensor"
+    },
+    {
+      "name": "IsNaN",
+      "since_version": 20,
+      "category": "tensor"
+    },
+    {
+      "name": "LRN",
+      "since_version": 13,
+      "category": "nn"
+    },
+    {
+      "name": "LSTM",
+      "since_version": 14,
+      "category": "rnn"
+    },
+    {
+      "name": "LayerNormalization",
+      "since_version": 17,
+      "category": "nn"
+    },
+    {
+      "name": "LeakyRelu",
+      "since_version": 16,
+      "category": "math"
+    },
+    {
+      "name": "Less",
+      "since_version": 13,
+      "category": "logical"
+    },
+    {
+      "name": "LessOrEqual",
+      "since_version": 16,
+      "category": "logical"
+    },
+    {
+      "name": "Log",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "LogSoftmax",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Loop",
+      "since_version": 19,
+      "category": "controlflow"
+    },
+    {
+      "name": "LpNormalization",
+      "since_version": 1,
+      "category": "nn"
+    },
+    {
+      "name": "LpPool",
+      "since_version": 18,
+      "category": "nn"
+    },
+    {
+      "name": "MatMul",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "MatMulInteger",
+      "since_version": 10,
+      "category": "math"
+    },
+    {
+      "name": "Max",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "MaxPool",
+      "since_version": 12,
+      "category": "nn"
+    },
+    {
+      "name": "MaxRoiPool",
+      "since_version": 1,
+      "category": "nn"
+    },
+    {
+      "name": "MaxUnpool",
+      "since_version": 11,
+      "category": "nn"
+    },
+    {
+      "name": "Mean",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "MeanVarianceNormalization",
+      "since_version": 13,
+      "category": "nn"
+    },
+    {
+      "name": "MelWeightMatrix",
+      "since_version": 17,
+      "category": "math"
+    },
+    {
+      "name": "Min",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Mish",
+      "since_version": 18,
+      "category": "math"
+    },
+    {
+      "name": "Mod",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Mul",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "Multinomial",
+      "since_version": 7,
+      "category": "generator"
+    },
+    {
+      "name": "Neg",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "NegativeLogLikelihoodLoss",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "NonMaxSuppression",
+      "since_version": 11,
+      "category": "object_detection"
+    },
+    {
+      "name": "NonZero",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Not",
+      "since_version": 1,
+      "category": "logical"
+    },
+    {
+      "name": "OneHot",
+      "since_version": 11,
+      "category": "tensor"
+    },
+    {
+      "name": "Optional",
+      "since_version": 15,
+      "category": "optional"
+    },
+    {
+      "name": "OptionalGetElement",
+      "since_version": 18,
+      "category": "optional"
+    },
+    {
+      "name": "OptionalHasElement",
+      "since_version": 18,
+      "category": "optional"
+    },
+    {
+      "name": "Or",
+      "since_version": 7,
+      "category": "logical"
+    },
+    {
+      "name": "PRelu",
+      "since_version": 16,
+      "category": "math"
+    },
+    {
+      "name": "Pad",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "Pow",
+      "since_version": 15,
+      "category": "math"
+    },
+    {
+      "name": "QLinearConv",
+      "since_version": 10,
+      "category": "nn"
+    },
+    {
+      "name": "QLinearMatMul",
+      "since_version": 10,
+      "category": "math"
+    },
+    {
+      "name": "QuantizeLinear",
+      "since_version": 19,
+      "category": "quantization"
+    },
+    {
+      "name": "RNN",
+      "since_version": 14,
+      "category": "rnn"
+    },
+    {
+      "name": "RandomNormal",
+      "since_version": 1,
+      "category": "generator"
+    },
+    {
+      "name": "RandomNormalLike",
+      "since_version": 1,
+      "category": "generator"
+    },
+    {
+      "name": "RandomUniform",
+      "since_version": 1,
+      "category": "generator"
+    },
+    {
+      "name": "RandomUniformLike",
+      "since_version": 1,
+      "category": "generator"
+    },
+    {
+      "name": "Range",
+      "since_version": 11,
+      "category": "generator"
+    },
+    {
+      "name": "Reciprocal",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "ReduceL1",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceL2",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceLogSum",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceLogSumExp",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceMax",
+      "since_version": 20,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceMean",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceMin",
+      "since_version": 20,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceProd",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceSum",
+      "since_version": 13,
+      "category": "reduction"
+    },
+    {
+      "name": "ReduceSumSquare",
+      "since_version": 18,
+      "category": "reduction"
+    },
+    {
+      "name": "RegexFullMatch",
+      "since_version": 20,
+      "category": "text"
+    },
+    {
+      "name": "Relu",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "Reshape",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "Resize",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "ReverseSequence",
+      "since_version": 10,
+      "category": "tensor"
+    },
+    {
+      "name": "RoiAlign",
+      "since_version": 16,
+      "category": "object_detection"
+    },
+    {
+      "name": "Round",
+      "since_version": 11,
+      "category": "math"
+    },
+    {
+      "name": "STFT",
+      "since_version": 17,
+      "category": "math"
+    },
+    {
+      "name": "Scan",
+      "since_version": 19,
+      "category": "controlflow"
+    },
+    {
+      "name": "ScatterElements",
+      "since_version": 18,
+      "category": "tensor"
+    },
+    {
+      "name": "ScatterND",
+      "since_version": 18,
+      "category": "tensor"
+    },
+    {
+      "name": "Selu",
+      "since_version": 6,
+      "category": "math"
+    },
+    {
+      "name": "SequenceAt",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceConstruct",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceEmpty",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceErase",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceInsert",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceLength",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "SequenceMap",
+      "since_version": 17,
+      "category": "sequence"
+    },
+    {
+      "name": "Shape",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "Shrink",
+      "since_version": 9,
+      "category": "nn"
+    },
+    {
+      "name": "Sigmoid",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Sign",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Sin",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Sinh",
+      "since_version": 9,
+      "category": "math"
+    },
+    {
+      "name": "Size",
+      "since_version": 19,
+      "category": "tensor"
+    },
+    {
+      "name": "Slice",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Softmax",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "SoftmaxCrossEntropyLoss",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Softplus",
+      "since_version": 1,
+      "category": "math"
+    },
+    {
+      "name": "Softsign",
+      "since_version": 1,
+      "category": "math"
+    },
+    {
+      "name": "SpaceToDepth",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Split",
+      "since_version": 18,
+      "category": "tensor"
+    },
+    {
+      "name": "SplitToSequence",
+      "since_version": 11,
+      "category": "sequence"
+    },
+    {
+      "name": "Sqrt",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Squeeze",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "StringConcat",
+      "since_version": 20,
+      "category": "text"
+    },
+    {
+      "name": "StringNormalizer",
+      "since_version": 10,
+      "category": "text"
+    },
+    {
+      "name": "StringSplit",
+      "since_version": 20,
+      "category": "text"
+    },
+    {
+      "name": "Sub",
+      "since_version": 14,
+      "category": "math"
+    },
+    {
+      "name": "Sum",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "Tan",
+      "since_version": 7,
+      "category": "math"
+    },
+    {
+      "name": "Tanh",
+      "since_version": 13,
+      "category": "math"
+    },
+    {
+      "name": "TfIdfVectorizer",
+      "since_version": 9,
+      "category": "nn"
+    },
+    {
+      "name": "ThresholdedRelu",
+      "since_version": 10,
+      "category": "math"
+    },
+    {
+      "name": "Tile",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "TopK",
+      "since_version": 11,
+      "category": "math"
+    },
+    {
+      "name": "Transpose",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Trilu",
+      "since_version": 14,
+      "category": "tensor"
+    },
+    {
+      "name": "Unique",
+      "since_version": 11,
+      "category": "tensor"
+    },
+    {
+      "name": "Unsqueeze",
+      "since_version": 13,
+      "category": "tensor"
+    },
+    {
+      "name": "Where",
+      "since_version": 16,
+      "category": "tensor"
+    },
+    {
+      "name": "Xor",
+      "since_version": 7,
+      "category": "logical"
+    }
+  ]
+}

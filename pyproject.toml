@@ -1,0 +1,15 @@
+[project]
+name = "sheetytorch"
+version = "0.0.0"
+description = "Compile neural networks into formula-only Excel workbooks, via ONNX."
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=9"]
+# Only needed to regenerate spec/opset20.json.
+spec = ["onnx==1.15.0", "numpy<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
