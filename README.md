@@ -1,9 +1,9 @@
-# SheetyTorch
+# py2xlsx
 
 Compile neural networks into Excel workbooks that use formulas only, with ONNX
 as the intermediate format.
 
-**Progress: [operator tracker](https://z-akaria13.github.io/SheetyTorch/)**
+**Progress: [operator tracker](https://z-akaria13.github.io/py2xlsx/)**
 
 ## Scope
 
