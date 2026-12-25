@@ -13,3 +13,4 @@ spec = ["onnx==1.15.0", "numpy<2"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--import-mode=importlib"
+pythonpath = ["."]
